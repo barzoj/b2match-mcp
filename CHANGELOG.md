@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Release Please updates this file from Conventional Commits when a release is cut.
 
+## [0.2.4](https://github.com/barzoj/b2match-mcp/compare/v0.2.3...v0.2.4) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** resolve npm audit advisories (cross-spawn, minimatch) ([#49](https://github.com/barzoj/b2match-mcp/issues/49)) ([d8243b7](https://github.com/barzoj/b2match-mcp/commit/d8243b7ce2d6e8da72223a2ea7a0185485aea1e7)), closes [#48](https://github.com/barzoj/b2match-mcp/issues/48)
+
 ## [0.2.3](https://github.com/barzoj/b2match-mcp/compare/v0.2.2...v0.2.3) (2026-11-24)
 
 
