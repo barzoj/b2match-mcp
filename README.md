@@ -7,6 +7,7 @@
 [![Node.js](https://img.shields.io/node/v/b2match-mcp)](https://nodejs.org/)
 [![ToolSDK MCP Registry](https://badges.toolsdk.ai/badge/b2match-mcp)](https://toolsdk-ai.github.io/toolsdk-mcp-registry/#b2match-mcp)
 [![barzoj/b2match-mcp MCP server](https://glama.ai/mcp/servers/barzoj/b2match-mcp/badges/score.svg)](https://glama.ai/mcp/servers/barzoj/b2match-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-barzoj-b2match-mcp-2cea3135/badge.svg)](https://www.tensorblock.co/mcp/servers/github-barzoj-b2match-mcp-2cea3135)
 
 Read-only MCP server for the [B2match](https://www.b2match.com/) event and matchmaking platform.
 
