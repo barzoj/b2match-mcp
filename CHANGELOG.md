@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Release Please updates this file from Conventional Commits when a release is cut.
 
+## [0.2.5](https://github.com/barzoj/b2match-mcp/compare/v0.2.4...v0.2.5) (2026-12-21)
+
+
+### Documentation
+
+* add TensorBlock MCP Index badge ([#55](https://github.com/barzoj/b2match-mcp/issues/55)) ([659ae26](https://github.com/barzoj/b2match-mcp/commit/659ae26feab98ee450b392a2d8387b7d561ae6df))
+
 ## [0.2.4](https://github.com/barzoj/b2match-mcp/compare/v0.2.3...v0.2.4) (2026-12-08)
 
 
